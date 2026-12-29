@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F6F1EA;
+  --color-plum: #2B1622;
+  --color-rose: #C65D7B;
+  --color-champagne: #C2A275;
+  --color-blush: #F2DCDD;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F6F1EA;
+    color: #2B1622;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-magazine {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C65D7B;
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
