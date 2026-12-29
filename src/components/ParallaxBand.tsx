@@ -24,7 +24,7 @@ export const ParallaxBand: React.FC = () => {
       className="relative flex min-h-[58vh] items-center overflow-hidden bg-[#2B1622] py-20"
     >
       <motion.img
-        src="/images/band-1.webp"
+        src={`${import.meta.env.BASE_URL}images/band-1.webp`}
         alt="Bright creative studio workspace with desks and natural light"
         loading="lazy"
         style={reduced ? undefined : { y, scale: 1.15 }}

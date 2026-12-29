@@ -52,7 +52,7 @@ export const Hero: React.FC = () => {
             className="mb-7 inline-flex items-center gap-3.5 rounded-2xl border border-[#C2A275]/45 bg-[#F6F1EA] px-4 py-2.5 shadow-lg"
           >
             <img
-              src="/mw-logo.png"
+              src={`${import.meta.env.BASE_URL}mw-logo.png`}
               alt="Magic Workx MW logo"
               className="h-9 w-auto object-contain"
             />

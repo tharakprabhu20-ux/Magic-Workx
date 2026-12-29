@@ -1,3 +1,5 @@
+const BASE = import.meta.env.BASE_URL;
+
 export interface ServiceCardItem {
   id: string;
   title: string;
@@ -42,15 +44,15 @@ export const STUDIO_CONTACT = {
 
 export const HERO_SLIDES = [
   {
-    image: '/images/hero-1.webp',
+    image: `${BASE}images/hero-1.webp`,
     alt: 'Sunlit minimalist creative studio desk with wooden table, notebook, and stoneware mug',
   },
   {
-    image: '/images/hero-2.webp',
+    image: `${BASE}images/hero-2.webp`,
     alt: 'Creative team collaborating around a warm wooden table with laptops and color swatches',
   },
   {
-    image: '/images/hero-3.webp',
+    image: `${BASE}images/hero-3.webp`,
     alt: 'Overhead view of a branding designer desk with paper samples, fabric swatches, and laptop',
   },
 ];
@@ -66,7 +68,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Paid social & search campaign setup',
       'Clear performance check-ins',
     ],
-    image: '/images/srv-marketing.webp',
+    image: `${BASE}images/srv-marketing.webp`,
     alt: 'Creative director photographing a tabletop product setup on a smartphone in warm studio light',
   },
   {
@@ -79,7 +81,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Packaging, menus & print collateral',
       'Social & presentation templates',
     ],
-    image: '/images/srv-branding.webp',
+    image: `${BASE}images/srv-branding.webp`,
     alt: 'Design studio moodboard and desk with creative sketches and warm lighting',
   },
   {
@@ -92,7 +94,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Focused service & product landing pages',
       'On-page SEO & WhatsApp integration',
     ],
-    image: '/images/srv-websites.webp',
+    image: `${BASE}images/srv-websites.webp`,
     alt: 'Modern laptop on a clean studio desk displaying a structured digital workspace',
   },
   {
@@ -105,7 +107,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Portfolio presentation feedback',
       'One-on-one interview readiness',
     ],
-    image: '/images/srv-career.webp',
+    image: `${BASE}images/srv-career.webp`,
     alt: 'Two professionals in a calm mentoring and portfolio review conversation with a notebook and laptop',
   },
   {
@@ -118,7 +120,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Structured initial screening',
       'Coordinated interview scheduling',
     ],
-    image: '/images/srv-staffing.webp',
+    image: `${BASE}images/srv-staffing.webp`,
     alt: 'Studio team gathered around a warm wooden table for a hiring and collaboration discussion',
   },
   {
@@ -131,7 +133,7 @@ export const SERVICES_LIST: ServiceCardItem[] = [
       'Launch & pop-up event styling',
       'Custom ribbons, cards & packaging',
     ],
-    image: '/images/srv-events.webp',
+    image: `${BASE}images/srv-events.webp`,
     alt: 'Curated luxury gift box tied with a dusty rose silk ribbon and dried botanicals on warm linen',
   },
 ];
@@ -150,7 +152,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Cafe & Hospitality',
     label: 'Concept work',
     caption: 'Cafe social-first identity, pour-over ritual photography & table menu cards.',
-    image: '/images/concept-1.webp',
+    image: `${BASE}images/concept-1.webp`,
     alt: 'Specialty coffee cafe table with ceramic pour-over carafe and minimalist menu card',
   },
   {
@@ -159,7 +161,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Branding & Craft',
     label: 'Concept work',
     caption: 'Frosted glass packaging direction & sunlit product styling on travertine.',
-    image: '/images/concept-2.webp',
+    image: `${BASE}images/concept-2.webp`,
     alt: 'Frosted glass skincare bottles with champagne caps on warm stone and blush linen',
   },
   {
@@ -168,7 +170,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Digital & Events',
     label: 'Concept work',
     caption: 'Calm boutique consultancy reception & service landing page direction.',
-    image: '/images/concept-3.webp',
+    image: `${BASE}images/concept-3.webp`,
     alt: 'Minimalist boutique studio reception desk with warm travertine and curved plaster walls',
   },
   {
@@ -177,7 +179,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Branding & Craft',
     label: 'Concept work',
     caption: 'Handwoven textile lookbook & packaging direction in earth and rose tones.',
-    image: '/images/concept-4.webp',
+    image: `${BASE}images/concept-4.webp`,
     alt: 'Handwoven Indian cotton and raw silk textiles stacked in warm ivory and dusty rose tones',
   },
   {
@@ -186,7 +188,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Digital & Events',
     label: 'Concept work',
     caption: 'Clean multi-device service showcase designed for effortless reading.',
-    image: '/images/concept-5.webp',
+    image: `${BASE}images/concept-5.webp`,
     alt: 'Two collaborators reviewing a clean editorial website layout on a laptop',
   },
   {
@@ -195,7 +197,7 @@ export const CONCEPT_GALLERY: ConceptPhotoItem[] = [
     category: 'Cafe & Hospitality',
     label: 'Concept work',
     caption: 'Intimate floral centerpiece, taper candles & linen event stationery.',
-    image: '/images/concept-6.webp',
+    image: `${BASE}images/concept-6.webp`,
     alt: 'Elegant event tablescape with white floral arrangements and warm glowing candles',
   },
 ];
@@ -205,28 +207,28 @@ export const PROCESS_PHOTOS: ProcessPhotoStep[] = [
     number: '01',
     title: 'Talk',
     description: 'We begin with an unhurried conversation to understand your goals and audience.',
-    image: '/images/proc-talk.webp',
+    image: `${BASE}images/proc-talk.webp`,
     alt: 'Founders and creative director talking over coffee at a warm wooden cafe table',
   },
   {
     number: '02',
     title: 'Plan',
     description: 'We map a clear scope, visual direction, and realistic timeline before building.',
-    image: '/images/proc-plan.webp',
+    image: `${BASE}images/proc-plan.webp`,
     alt: 'Overhead flat-lay of wireframes, neutral notes, and a fountain pen on an ivory desk',
   },
   {
     number: '03',
     title: 'Create',
     description: 'Design, copy, code, or curation takes shape through focused iterative reviews.',
-    image: '/images/proc-create.webp',
+    image: `${BASE}images/proc-create.webp`,
     alt: 'Designer working intently on a laptop in a sunlit studio beside indoor greenery',
   },
   {
     number: '04',
     title: 'Grow',
     description: 'We launch cleanly and stay beside you as your brand and team expand.',
-    image: '/images/proc-grow.webp',
+    image: `${BASE}images/proc-grow.webp`,
     alt: 'Team collaborating around laptops and planning next steps together on a wooden table',
   },
 ];

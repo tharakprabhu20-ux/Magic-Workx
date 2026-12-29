@@ -13,7 +13,7 @@ export const AboutSection: React.FC = () => {
           <ImageWipe className="col-span-7">
             <div className="overflow-hidden rounded-3xl border border-[#C2A275]/35 bg-[#F6F1EA] p-2 shadow-lg">
               <img
-                src="/images/about-1.webp"
+                src={`${import.meta.env.BASE_URL}images/about-1.webp`}
                 alt="Creative professional working at a warm wooden office desk"
                 loading="lazy"
                 className="aspect-[3/4] w-full rounded-2xl object-cover"
@@ -24,7 +24,7 @@ export const AboutSection: React.FC = () => {
           <ImageWipe delay={0.12} className="col-span-5 mt-10">
             <div className="overflow-hidden rounded-3xl border border-[#C2A275]/35 bg-[#F6F1EA] p-2 shadow-lg">
               <img
-                src="/images/about-2.webp"
+                src={`${import.meta.env.BASE_URL}images/about-2.webp`}
                 alt="Overhead view of collaborative laptop and notebook workspace"
                 loading="lazy"
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
@@ -32,7 +32,7 @@ export const AboutSection: React.FC = () => {
             </div>
             <div className="-ml-8 mt-4 overflow-hidden rounded-3xl border border-[#C2A275]/40 bg-[#F6F1EA] p-2 shadow-xl">
               <img
-                src="/images/about-3.webp"
+                src={`${import.meta.env.BASE_URL}images/about-3.webp`}
                 alt="Creative studio shelf with camera, sketches, and tactile supplies"
                 loading="lazy"
                 className="aspect-[4/3] w-full rounded-2xl object-cover"

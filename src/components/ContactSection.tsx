@@ -42,7 +42,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
         <ImageWipe className="lg:col-span-5">
           <div className="overflow-hidden rounded-3xl border border-[#C2A275]/35 bg-white p-2.5 shadow-[0_20px_50px_rgba(43,22,34,0.08)]">
             <img
-              src="/images/contact-1.webp"
+              src={`${import.meta.env.BASE_URL}images/contact-1.webp`}
               alt="Studio consultation around a warm wooden table with laptop and notes"
               loading="lazy"
               className="aspect-[3/4] w-full rounded-2xl object-cover"

@@ -34,7 +34,7 @@ export const Navbar: React.FC = () => {
         <a href="#home" className="flex items-center gap-3">
           <span className="flex h-10 w-14 items-center justify-center rounded-lg border border-[#C2A275]/35 bg-[#F6F1EA] px-1.5 py-1 shadow-xs">
             <img
-              src="/mw-logo.png"
+              src={`${import.meta.env.BASE_URL}mw-logo.png`}
               alt="Magic Workx MW logo"
               className="h-full w-full object-contain"
             />
